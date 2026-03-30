@@ -34,6 +34,8 @@ To run this code, you will need a MIPS simulator. The recommended simulator (use
 
 5. Click Run > Go (or press F5) to start the calculator in the "Run I/O" tab.
 
+> **Note:** Due to MARS simulator limitations, non-numeric or empty inputs are not caught by standard exceptions and will cause a runtime halt.
+
 Author
 
 Cauã Grecco
